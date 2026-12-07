@@ -1,10 +1,10 @@
 {
   "applicationId": "cn.yueya.life",
-  "version": "0.8.12",
-  "versionCode": 812,
+  "version": "0.8.14",
+  "versionCode": 814,
   "minSdk": 26,
-  "apkUrl": "https://github.com/zhiqiyue918-sys/yueya-updates/releases/download/yueya-v0.8.12/yueya-v0.8.12.apk",
-  "sha256": "7e419fd46d53c910afbed9ad9d61c85fdf194f1f8c86406323f6364158893fe9",
-  "size": 8044894,
-  "notes": "更新改为国内源优先、GitHub回退。国内源使用分类坞发布站的独立/yueya/目录，两个来源都校验应用ID、版本、大小、SHA-256与签名。旧版0.8.11先从GitHub升级；安装0.8.12后，后续更新优先使用国内源。"
+  "apkUrl": "https://github.com/zhiqiyue918-sys/yueya-updates/releases/download/yueya-v0.8.14/yueya-v0.8.14.apk",
+  "sha256": "638d56e15ef12592fbe71476354e8cdd515372ec815cbf4e6474212232224b9b",
+  "size": 8068114,
+  "notes": "新增冰箱分位置保鲜与自动买菜清单、早C晚A及多活性科学护肤自动轮换、按器械与体态自动排具体训练动作，并修复了全量深检发现的数十处核心缺陷；覆盖安装保留原有记录与 API 设置。"
 }
